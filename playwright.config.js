@@ -15,9 +15,11 @@ export default defineConfig({
       width: 500,
       height: 500
     },
-    actionTimeout: 10000,
-    navigationTimeout: 15000,
-    globalTimeout: 60000,
+    // actionTimeout: 10000,
+    // navigationTimeout: 15000,
+    //globalTimeout: 60000,
+    video: 'retain-on-failure',
+    trace: 'retain-on-failure'
   },
 
   /* Configure projects for major browsers */
