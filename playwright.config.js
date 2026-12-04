@@ -3,9 +3,9 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
+  fullyParallel: false,
   reporter: 'html',
   timeout: 40000,
-
   expect: {
     timeout: 60000
   },
@@ -28,8 +28,6 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
-    
-
     /* Test against mobile viewports. */
     // {
     //   name: 'Mobile Chrome',
