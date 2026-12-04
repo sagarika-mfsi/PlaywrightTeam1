@@ -4,7 +4,11 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   fullyParallel: false,
-  reporter: 'html',
+  //reporter: 'html',
+  reporter:[
+    ['line'], ['list'],['html'],['json', { outputFile: 'junittest-results.json' }],
+    ['junit', { outputFile: 'jsontest-results.xml' }]
+  ],
   timeout: 40000,
   expect: {
     timeout: 60000

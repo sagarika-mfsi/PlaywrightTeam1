@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="1" time="70.997687">
+<testsuite name="reporting\builtinReporter.spec.js" timestamp="2026-12-04T11:22:44.575Z" hostname="chromium" tests="3" failures="0" skipped="0" time="60.624" errors="1">
+<testcase name="test01" classname="reporting\builtinReporter.spec.js" time="7.456">
+</testcase>
+<testcase name="test02" classname="reporting\builtinReporter.spec.js" time="42.115">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\reporting-builtinReporter-test02-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\reporting-builtinReporter-test02-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\reporting-builtinReporter-test02-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 40000ms exceeded." type="Error">
+<![CDATA[  [chromium] › reporting\builtinReporter.spec.js:8:1 › test02 ──────────────────────────────────────
+
+    Test timeout of 40000ms exceeded.
+
+    Error: expect(page).toHaveTitle(expected) failed
+
+    Expected: "LinkedIn India: Log In or Sign Up"
+    Received: "Log In or Sign Up | LinkedIn"
+
+    Call log:
+      - Expect "toHaveTitle" with timeout 60000ms
+        63 × locator resolved to <html lang="en" dir="ltr" translate="no">…</html>
+           - unexpected value "Log In or Sign Up | LinkedIn"
+      - Test timeout of 40000ms exceeded.
+
+
+       8 | test('test02', async ({ page }) => {
+       9 |     await page.goto('https://in.linkedin.com/');
+    > 10 |     await expect(page).toHaveTitle('LinkedIn India: Log In or Sign Up');
+         |                        ^
+      11 | })
+      12 |
+      13 | test('test03', async ({ page }) => {
+        at C:\Users\sagarikas\OneDrive\Desktop\PlaywrightWorkspace\tests\reporting\builtinReporter.spec.js:10:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\reporting-builtinReporter-test02-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\reporting-builtinReporter-test02-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\reporting-builtinReporter-test02-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\reporting-builtinReporter-test02-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="test03" classname="reporting\builtinReporter.spec.js" time="11.053">
+</testcase>
+</testsuite>
+</testsuites>
