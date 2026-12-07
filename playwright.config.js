@@ -9,9 +9,12 @@ export default defineConfig({
   //   ['line'], ['list'],['html'],['json', { outputFile: 'junittest-results.json' }],
   //   ['junit', { outputFile: 'jsontest-results.xml' }]
   // ],
+  // reporter: [
+  //       ['allure-playwright', {}]
+  //   ],
   reporter: [
-        ['allure-playwright', {}]
-    ],
+    ['./tests/reporting/custom-reporter.js']
+  ],
   timeout: 40000,
   expect: {
     timeout: 60000
