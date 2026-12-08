@@ -58,3 +58,5 @@ test.only('delete user', async ({ request }) => {
     expect(data.status()).toBe(204);
 
 })
+
+
