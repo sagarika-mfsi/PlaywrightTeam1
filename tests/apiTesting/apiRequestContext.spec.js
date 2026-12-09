@@ -1,8 +1,8 @@
-import { test, expect, playwright } from '@playwright/test';
+import { test, expect, request} from '@playwright/test';
 
 test('Create API context', async () => {
 
-    const apiContext = await playwright.request.newContext();
+    const apiContext = await request.newContext();
 
     const response = await apiContext.get(
         'https://jsonplaceholder.typicode.com/posts/1'
