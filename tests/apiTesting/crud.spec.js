@@ -6,6 +6,7 @@ test('get user', async ({ request }) => {
     console.log(await data.json());
 
     expect(data.status()).toBe(200);
+    
 })
 
 test('create user', async ({ request }) => {
